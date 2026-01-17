@@ -155,12 +155,3 @@ docker-compose logs backend
 
 Anant
 
----
-
-Agar aap chaho to main isi setup ke liye:
-
-* Kubernetes / Minikube YAML
-* Production (Nginx + build)
-* CI/CD ready README
-
-bhi bana sakta hoon.
