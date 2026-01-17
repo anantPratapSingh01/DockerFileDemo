@@ -1,0 +1,54 @@
+
+# ======================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+
+# ======================
+dist/
+build/
+.vite/
+
+
+.env
+.env.*
+!.env.example
+
+
+# ======================
+Dockerfile
+docker-compose.override.yml
+
+
+# ======================
+logs/
+*.log
+
+
+# ======================
+.DS_Store
+Thumbs.db
+
+
+# ======================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+
+# ======================
+backend/node_modules/
+backend/dist/
+
+
+# ======================
+vite-project/node_modules/
+vite-project/dist/
+
+
+# ======================
+coverage/

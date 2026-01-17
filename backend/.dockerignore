@@ -1,0 +1,30 @@
+# Node modules (local machine ke)
+node_modules
+
+# Logs
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+
+# Environment variables
+.env
+
+# Git
+.git
+.gitignore
+
+# Docker files
+Dockerfile
+docker-compose.yml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build output (React)
+build
+dist
+
+# IDE / Editor
+.vscode
+.idea
